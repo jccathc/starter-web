@@ -8,9 +8,11 @@ This example is to show different parts of the Git repository and various comman
 
 ## Purpose
 
-As stated above, the main purpose is to provide simple examples for Git training demos
+As stated above, the main purpose is to provide simple examples for Git training demos. Modifying purpose.
 
 ## How to Contribute
+
+Contribute by making changes to the document and add, commit, push changes as explained in the videos.
 
 ## Deployment
 
