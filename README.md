@@ -17,3 +17,7 @@ Contribute by making changes to the document and add, commit, push changes as ex
 ## Deployment
 
 This is a simple web project, deployment can be on any web server or even local file system
+
+### Copyright
+
+2026 Copyright git.training
