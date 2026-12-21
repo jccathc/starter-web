@@ -1,6 +1,6 @@
 # Starter Web Repo
 
-This is a simple website project for showiong how to use Git and Github together. Also getting a document in all stages of Git.
+This is a simple website project for showiong how to use Git and Github together. Also getting a document in all stages of Git. More changes from myfeature branch too
 
 ## Introduction
 
