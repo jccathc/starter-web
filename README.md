@@ -13,6 +13,7 @@ As stated above, the main purpose is to provide simple examples for Git training
 ## How to Contribute
 
 Contribute by making changes to the document and add, commit, push changes as explained in the videos.
+Please fork this repository and then issue pull requests for review
 
 ## Deployment
 
