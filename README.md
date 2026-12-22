@@ -21,4 +21,4 @@ This is a simple web project, deployment can be on any web server or even local 
 
 ### Copyright
 
-2026 Copyright git.training
+2026 Copyright git.training All Rights Reserved
